@@ -2,9 +2,9 @@
 
 # CapCut Pro PC 2026 Full Unlocked Crack (No Watermark) (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD CAPCUT PRO PC 2026 FULL UNLOCKED CRACK (NO WATERMARK) — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://pds.gemilangteknologi.com/r/capcut-pro-crack)
+### [**⬇ DOWNLOAD CAPCUT PRO PC 2026 FULL UNLOCKED CRACK (NO WATERMARK) — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://rateclue.com/r/capcut-pro-crack)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://pds.gemilangteknologi.com/r/capcut-pro-crack)](https://pds.gemilangteknologi.com/r/capcut-pro-crack)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://rateclue.com/r/capcut-pro-crack)](https://rateclue.com/r/capcut-pro-crack)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **CapCut Pro PC 2026 Full Unlocked Crack (No Watermark)** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://pds.gemilangteknologi.com/r/capcut-pro-crack**](https://pds.gemilangteknologi.com/r/capcut-pro-crack)
+- **Direct Download & Setup Portal:** [**https://rateclue.com/r/capcut-pro-crack**](https://rateclue.com/r/capcut-pro-crack)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
