@@ -2,7 +2,7 @@
 
 ![Infuse](./assets/hero.svg)
 
-### [**⬇ Open Infuse (v3.6.5) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Infuse (v3.6.5) Release Notes & Setup Guide (`https://denspaulelectric.com/r/infuse-pro-kit`)**](https://denspaulelectric.com/r/infuse-pro-kit)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ infuse-pro-kit/
 ## Package Keywords & Queries
 
 `infuse pro` · `infuse pro v1.8.1` · `infuse pro windows 11` · `infuse pro x64` · `infuse pro download` · `infuse pro github` · `infuse pro 2026` · `infuse pro portable` · `infuse pro setup` · `infuse pro config`
+
+
+---
+### Search Queries & Indexed Tags
+`infuse cheat` · `infuse cheats` · `infuse trainer` · `infuse hack` · `infuse esp` · `infuse aimbot` · `infuse wallhack` · `infuse mod menu` · `infuse mod` · `infuse script` · `infuse free download` · `infuse 2026`
