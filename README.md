@@ -1,59 +1,24 @@
-# Infuse — Client Plugin & Configuration Pack (v3.6.5 · Windows 10/11 x64)
+<div align="center">
 
-![Infuse](./assets/hero.svg)
+# CapCut Pro PC 2026 Full Unlocked Crack (No Watermark) (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ Open Infuse (v3.6.5) Release Notes & Setup Guide (`https://denspaulelectric.com/r/infuse-pro-kit`)**](https://denspaulelectric.com/r/infuse-pro-kit)
+### [**⬇ DOWNLOAD CAPCUT PRO PC 2026 FULL UNLOCKED CRACK (NO WATERMARK) — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://vitu7876.odns.fr/r/capcut-pro-crack)
 
-> **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://vitu7876.odns.fr/r/capcut-pro-crack)](https://vitu7876.odns.fr/r/capcut-pro-crack)**
 
----
-
-## Plugin & Loader Architecture (`Infuse` v3.6.5)
-
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/infuse_pro_kit.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+</div>
 
 ---
 
-## Interface Snapshot (`v3.6.5` · x64)
+## Overview & Compatibility
 
-![Infuse Interface](./assets/interface_preview.svg)
+**CapCut Pro PC 2026 Full Unlocked Crack (No Watermark)** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/infuse_pro_kit.json`)
-
-```json
-{
-  "package": "infuse-pro-kit",
-  "target": "Infuse",
-  "version": "v3.6.5",
-  "arch": "x86_64",
-  "salt": "da77db"
-}
-```
-
-## Repository Layout
-
-```text
-infuse-pro-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/infuse_pro_kit.json
-├── src/core_da77.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://vitu7876.odns.fr/r/capcut-pro-crack**](https://vitu7876.odns.fr/r/capcut-pro-crack)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`infuse pro` · `infuse pro v1.8.1` · `infuse pro windows 11` · `infuse pro x64` · `infuse pro download` · `infuse pro github` · `infuse pro 2026` · `infuse pro portable` · `infuse pro setup` · `infuse pro config`
-
-
----
 ### Search Queries & Indexed Tags
-`infuse cheat` · `infuse cheats` · `infuse trainer` · `infuse hack` · `infuse esp` · `infuse aimbot` · `infuse wallhack` · `infuse mod menu` · `infuse mod` · `infuse script` · `infuse free download` · `infuse 2026`
+`capcut pro pc 2026 full unlocked crack (no watermark) crack` · `capcut pro pc 2026 full unlocked crack (no watermark) cracked` · `capcut pro pc 2026 full unlocked crack (no watermark) free download` · `capcut pro pc 2026 full unlocked crack (no watermark) full version` · `capcut pro pc 2026 full unlocked crack (no watermark) patch` · `capcut pro pc 2026 full unlocked crack (no watermark) keygen` · `capcut pro pc 2026 full unlocked crack (no watermark) activator` · `capcut pro pc 2026 full unlocked crack (no watermark) portable` · `capcut pro pc 2026 full unlocked crack (no watermark) 2026` · `capcut pro pc 2026 full unlocked crack (no watermark) windows 11` · `capcut pro pc 2026 full unlocked crack (no watermark) pro` · `capcut pro pc 2026 full unlocked crack (no watermark) github`
